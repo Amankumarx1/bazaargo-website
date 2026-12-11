@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Check, Copy, Download, ShieldCheck, Smartphone, AlertCircle } from "lucide-react";
@@ -15,7 +15,20 @@ export function DownloadSection({ compact = false }: DownloadSectionProps) {
   const [copiedSha, setCopiedSha] = useState(false);
   const [downloadNotice, setDownloadNotice] = useState("");
   const destination = resolveActiveDownloadDestination();
+  const [qrUrl, setQrUrl] = useState(destination.fullShareUrl);
   const { version, releaseDate, fileSize, sha256, packageId } = siteConfig.download;
+
+  useEffect(() => {
+    if (!destination.isAvailable) {
+      setQrUrl("");
+      return;
+    }
+    if (destination.url.startsWith("/") && typeof window !== "undefined") {
+      setQrUrl(`${window.location.origin}${destination.url}`);
+    } else {
+      setQrUrl(destination.fullShareUrl);
+    }
+  }, [destination.isAvailable, destination.url, destination.fullShareUrl]);
 
   const handleCopySha = async () => {
     if (!sha256) return;
@@ -180,16 +193,21 @@ export function DownloadSection({ compact = false }: DownloadSectionProps) {
 
             {/* Right column: QR code ONLY for configured active destination */}
             <div className="flex flex-col items-center justify-center lg:col-span-4">
-              {destination.isAvailable && destination.fullShareUrl ? (
+              {destination.isAvailable && qrUrl ? (
                 <div className="flex flex-col items-center text-center">
                   <QrCodeSvg
-                    value={destination.fullShareUrl}
-                    size={156}
+                    value={qrUrl}
+                    size={168}
                     label="QR code linking to official BazaarGo Android download"
                   />
-                  <p className="mt-3 max-w-[220px] text-xs text-white/65">
+                  <p className="mt-3 max-w-[240px] text-xs text-white/70">
                     Scan with your Android camera to open the official BazaarGo download link directly on your phone.
                   </p>
+                  {qrUrl.includes("://localhost") || qrUrl.includes("://127.0.0.1") ? (
+                    <p className="mt-1.5 max-w-[240px] text-[11px] text-[#FFF0E5]/80">
+                      Previewing on localhost — scan once deployed on your live domain or LAN IP.
+                    </p>
+                  ) : null}
                 </div>
               ) : (
                 <div className="rounded-2xl border border-white/15 bg-white/5 p-6 text-center">

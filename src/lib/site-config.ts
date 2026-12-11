@@ -48,11 +48,21 @@ function cleanEnvUrl(raw: string | undefined): string {
   return "";
 }
 
+function resolveSiteUrl(): string {
+  const explicit = (process.env.NEXT_PUBLIC_SITE_URL || "").trim().replace(/\/+$/, "");
+  if (explicit) return explicit;
+  const vercelProd = (process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL || "").trim();
+  if (vercelProd) return `https://${vercelProd.replace(/^https?:\/\//, "").replace(/\/+$/, "")}`;
+  const vercelUrl = (process.env.NEXT_PUBLIC_VERCEL_URL || process.env.VERCEL_URL || "").trim();
+  if (vercelUrl) return `https://${vercelUrl.replace(/^https?:\/\//, "").replace(/\/+$/, "")}`;
+  return "http://localhost:3000";
+}
+
 export const siteConfig: SiteConfig = {
   brandName: "BazaarGo",
   tagline: "Everything Nearby. One App.",
   supportingMessage: "Shop. Eat. Book. More.",
-  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://bazaargo-website.vercel.app").replace(/\/+$/, ""),
+  siteUrl: resolveSiteUrl(),
   download: {
     mode: normalizeDownloadMode(process.env.NEXT_PUBLIC_APP_DOWNLOAD_MODE),
     playStoreUrl: cleanEnvUrl(process.env.NEXT_PUBLIC_PLAY_STORE_URL),

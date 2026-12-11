@@ -9,7 +9,7 @@ interface QrCodeSvgProps {
   label?: string;
 }
 
-export function QrCodeSvg({ value, size = 148, label = "Scan to open official Android download" }: QrCodeSvgProps) {
+export function QrCodeSvg({ value, size = 164, label = "Scan to open official Android download" }: QrCodeSvgProps) {
   const [svgMarkup, setSvgMarkup] = useState<string>("");
 
   useEffect(() => {
@@ -21,10 +21,11 @@ export function QrCodeSvg({ value, size = 148, label = "Scan to open official An
 
     QRCode.toString(value, {
       type: "svg",
-      margin: 1,
+      margin: 4,
+      errorCorrectionLevel: "M",
       width: size,
       color: {
-        dark: "#151515",
+        dark: "#000000",
         light: "#FFFFFF",
       },
     })
@@ -43,15 +44,15 @@ export function QrCodeSvg({ value, size = 148, label = "Scan to open official An
   if (!value || !svgMarkup) return null;
 
   return (
-    <div className="inline-flex flex-col items-center rounded-2xl border border-[#F0E4DC] bg-white p-3 shadow-sm">
+    <div className="inline-flex flex-col items-center rounded-2xl border border-[#F0E4DC] bg-white p-3.5 shadow-sm">
       <div
         role="img"
         aria-label={label}
         style={{ width: size, height: size }}
-        className="[&_svg]:h-full [&_svg]:w-full"
+        className="rounded-lg bg-white [&_svg]:h-full [&_svg]:w-full"
         dangerouslySetInnerHTML={{ __html: svgMarkup }}
       />
-      <span className="mt-2 text-[11px] font-semibold text-[#686868]">Scan on Android</span>
+      <span className="mt-2 text-[11px] font-bold text-[#151515]">Scan on Android</span>
     </div>
   );
 }
