@@ -1,10 +1,27 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Environment & secrets
 .env
 .env.*
+!.env.example
+
+# Vercel & logs
 .vercel/
 *.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Keys, certificates & OS artifacts
 *.key
 *.pem
 *.jks
 .DS_Store
 Thumbs.db
-node_modules/
