@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BazaarGo — Everything Nearby. One App.</title>
+  <meta name="description" content="Discover groceries, fast food, stationery, restaurants, and laundry services through BazaarGo, your local marketplace app." />
+  <meta name="keywords" content="BazaarGo, local shopping app, grocery shopping app, restaurant ordering app, nearby stationery stores, laundry booking app, local marketplace" />
+  <meta name="theme-color" content="#FF6B00" />
+  <link rel="canonical" href="https://bazaargo-app.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="BazaarGo" />
+  <meta property="og:title" content="BazaarGo — Everything Nearby. One App." />
+  <meta property="og:description" content="Discover groceries, fast food, stationery, restaurants, and laundry services through BazaarGo, your local marketplace app." />
+  <meta property="og:image" content="/images/bazaargo-logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="BazaarGo — Everything Nearby. One App." />
+  <meta name="twitter:description" content="Discover groceries, fast food, stationery, restaurants, and laundry services through BazaarGo, your local marketplace app." />
+  <meta name="twitter:image" content="/images/bazaargo-logo.png" />
+  <link rel="icon" type="image/png" href="/images/favicon.png" />
+  <link rel="apple-touch-icon" href="/images/bazaargo-logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"BazaarGo","operatingSystem":"Android","applicationCategory":"ShoppingApplication","description":"BazaarGo brings groceries, fast food, stationery, food and restaurants, and laundry services from participating local businesses into one Android application.","url":"https://bazaargo-app.vercel.app"}</script>
+</head>
+<body>
+  <a href="#main-content" class="sr-only skip-link">Skip to main content</a>
+  <header class="site-header">
+  <div class="container nav-bar">
+    <a href="/" class="brand" aria-label="BazaarGo Home">
+      <img src="/images/bazaargo-logo.png" alt="BazaarGo official shopping bag logo" width="40" height="40" class="brand-logo-img" />
+      <span class="brand-word">Bazaar<span>Go</span></span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="Primary Navigation">
+      <a href="/" data-nav-section="top" class="nav-link active">Home</a>
+<a href="/#about" data-nav-section="about" class="nav-link">About</a>
+<a href="/#categories" data-nav-section="categories" class="nav-link">Categories</a>
+<a href="/#how-it-works" data-nav-section="how-it-works" class="nav-link">How It Works</a>
+<a href="/#features" data-nav-section="features" class="nav-link">Features</a>
+<a href="/contact" data-nav-section="contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="/download" class="btn btn-primary btn-sm nav-desktop-cta">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>Download App</span>
+      </a>
+      <button id="mobileMenuBtn" type="button" class="hamburger-btn" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileNavDrawer" class="mobile-drawer">
+    <nav class="mobile-nav-list" aria-label="Mobile Navigation">
+      <a href="/" class="mobile-nav-link active"><span>Home</span></a>
+<a href="/#about" class="mobile-nav-link"><span>About</span></a>
+<a href="/#categories" class="mobile-nav-link"><span>Categories</span></a>
+<a href="/#how-it-works" class="mobile-nav-link"><span>How It Works</span></a>
+<a href="/#features" class="mobile-nav-link"><span>Features</span></a>
+<a href="/contact" class="mobile-nav-link"><span>Contact</span></a>
+      <div style="margin-top:10px;padding-top:12px;border-top:1px solid var(--border);">
+        <a href="/download" class="btn btn-primary" style="width:100%;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Download App</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+    
+<section id="top" class="hero">
+  <div class="container grid-2">
+    <div>
+      <div class="eyebrow"><span>YOUR LOCAL MARKETPLACE</span></div>
+      <h1 class="hero-title">Everything Nearby.<br /><span class="accent">One App.</span></h1>
+      <p class="lead">
+        From fresh groceries and delicious meals to stationery and laundry services, discover your everyday essentials and local services through one convenient application.
+      </p>
+      <div class="hero-ctas">
+        <a href="/download" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Download for Android</span></a>
+        <a href="#categories" class="btn btn-outline"><span>Explore Categories</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+      <p class="hero-note">
+        Your everyday local marketplace, right at your fingertips. <span class="tag-green">· Android v1.0</span>
+      </p>
+    </div>
+
+    <div class="phone-wrap">
+      <div class="phone-glow" aria-hidden="true"></div>
+      <div class="phone-device">
+        <div class="phone-speaker"><span></span></div>
+        <div class="phone-top">
+          <div class="phone-top-left">
+            <img src="/images/bazaargo-logo.png" alt="BazaarGo icon" width="28" height="28" style="width:28px;height:28px;object-fit:contain;" />
+            <div>
+              <div style="font-size:12px;font-weight:800;">BazaarGo Android</div>
+              <div style="font-size:10px;color:var(--muted);font-weight:600;">Selected neighbourhood pin</div>
+            </div>
+          </div>
+          <span class="phone-badge">Illustrative UI</span>
+        </div>
+
+        <div class="phone-tabs" role="tablist" aria-label="Illustrative App Screens">
+          <button type="button" role="tab" aria-selected="true" data-phone-tab="explore" class="phone-tab">Categories</button>
+          <button type="button" role="tab" aria-selected="false" data-phone-tab="cart" class="phone-tab">Cart &amp; COD</button>
+          <button type="button" role="tab" aria-selected="false" data-phone-tab="orders" class="phone-tab">Orders &amp; QR</button>
+        </div>
+
+        <div class="phone-viewport">
+          <div class="phone-panel" data-phone-panel="explore">
+            <div class="phone-search">Search groceries, food, stationery, laundry…</div>
+            <div class="phone-cat-grid">
+              <div class="phone-mini-card">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14l-1.5 8h-11z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+                <div class="phone-mini-title">Groceries</div>
+                <div class="phone-mini-sub">Produce, dairy, staples</div>
+              </div>
+              <div class="phone-mini-card">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M4 11a8 8 0 0 1 16 0M5 15h14v2a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z"/></svg>
+                <div class="phone-mini-title">Fast Food</div>
+                <div class="phone-mini-sub">Burgers, rolls, snacks</div>
+              </div>
+              <div class="phone-mini-card">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                <div class="phone-mini-title">Stationery</div>
+                <div class="phone-mini-sub">Notebooks, pens, art</div>
+              </div>
+              <div class="phone-mini-card">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E95400" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><line x1="6" y1="17" x2="18" y2="17"/></svg>
+                <div class="phone-mini-title">Restaurants</div>
+                <div class="phone-mini-sub">Thalis, biryani, meals</div>
+              </div>
+            </div>
+            <div class="phone-laundry-row">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+                <div>
+                  <div style="font-size:12px;font-weight:700;">Laundry Services</div>
+                  <div style="font-size:10px;color:var(--muted);">Pickup slot &amp; garment care</div>
+                </div>
+              </div>
+              <span class="phone-badge" style="color:var(--black);">Book</span>
+            </div>
+          </div>
+
+          <div class="phone-panel" data-phone-panel="cart" hidden>
+            <div class="phone-mini-card" style="padding:14px;margin-bottom:10px;">
+              <div style="font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;">Illustrative Order Summary</div>
+              <div style="margin-top:10px;display:flex;justify-content:space-between;font-size:12px;"><span>Selected store items</span><strong>Calculated in-app</strong></div>
+              <div style="margin-top:6px;display:flex;justify-content:space-between;font-size:12px;"><span>Fulfillment option</span><strong style="color:var(--green);">Delivery or Self-Pickup</strong></div>
+              <div style="margin-top:6px;display:flex;justify-content:space-between;font-size:12px;"><span>Payment mode</span><strong style="color:var(--orange);">Cash on Delivery</strong></div>
+            </div>
+            <div style="padding:12px;border-radius:12px;border:1px solid rgba(33,139,69,0.25);background:var(--green-soft);font-size:11.5px;">
+              <strong style="color:var(--green);">Transparent Bill Breakdown</strong>
+              <p style="margin:4px 0 0;color:var(--muted);">Review subtotal, applicable delivery or platform charges, discounts, and downloadable PDF invoice directly in the app.</p>
+            </div>
+          </div>
+
+          <div class="phone-panel" data-phone-panel="orders" hidden>
+            <div class="phone-mini-card" style="padding:14px;margin-bottom:10px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <strong style="font-size:12.5px;">Order Status &amp; Updates</strong>
+                <span style="padding:2px 8px;border-radius:999px;background:var(--green-soft);color:var(--green);font-size:10px;font-weight:700;">Active</span>
+              </div>
+              <p style="margin:8px 0 0;font-size:11.5px;color:var(--muted);">Confirmed → Preparing → Ready / Dispatched. Follow updates, saved addresses, or open support from your account.</p>
+            </div>
+            <div class="phone-mini-card" style="padding:14px;text-align:center;background:#fff;">
+              <strong style="font-size:12px;">Doorstep Verification</strong>
+              <p style="margin:4px 0 0;font-size:11px;color:var(--muted);">Show your in-app delivery QR or PIN at handoff to confirm completion.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="phone-footer-note">Illustrative Android interface preview · Features shown match live app workflows</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section section-white">
+  <div class="container grid-2">
+    <div class="photo-frame">
+      <img src="/images/intro-marketplace.png" alt="Warm local Indian marketplace counter with saffron shopping bag filled with fresh groceries" loading="lazy" />
+    </div>
+    <div>
+      <p class="eyebrow-plain">INTRODUCING BAZAARGO</p>
+      <h2 class="section-title">Your Neighbourhood Marketplace, Reimagined.</h2>
+      <p class="lead">BazaarGo brings everyday shopping and local services together in one place.</p>
+      <p class="lead">Discover nearby grocery stores, explore restaurant menus, purchase stationery, order quick meals, and book laundry services through one convenient Android application.</p>
+      <p class="lead">Our goal is to make local shopping simpler for customers while creating more digital opportunities for neighbourhood businesses.</p>
+      <div class="hero-ctas" style="margin-top:26px;">
+        <a href="/about" class="btn btn-outline btn-sm"><span>About BazaarGo</span></a>
+        <strong style="font-size:14px;">Shop. Eat. Book. More.</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="categories" class="section">
+  <div class="container">
+    <div class="section-head-row">
+      <div style="max-width:640px;">
+        <p class="eyebrow-plain">FIVE MARKETPLACE CATEGORIES</p>
+        <h2 class="section-title">Everyday Categories Built Into One App.</h2>
+        <p class="lead">Each category on BazaarGo has dedicated store listings, item details, and ordering workflows suited to what you need.</p>
+      </div>
+      <a href="/categories" class="link-arrow"><span>View all 5 categories</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+    <div class="cat-grid">
+      <article class="cat-card">
+  <div class="cat-media">
+    <img src="/images/cat-groceries.png" alt="Fresh vegetables, fruits, milk bottle, grains, and kitchen essentials in a woven grocery basket" loading="lazy" />
+    <div class="cat-pill-overlay">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14l-1.5 8h-11z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+      <span>01 · Groceries</span>
+    </div>
+  </div>
+  <div class="cat-body">
+    <span class="badge-tag badge-tag-green">Groceries</span>
+    <h3>Fresh Essentials, Delivered to Your Door.</h3>
+    <p>Shop everyday groceries from participating neighbourhood stores. Find fresh produce, dairy, bakery products, packaged foods, kitchen essentials, beverages, and household supplies in one place.</p>
+    <div class="chip-wrap"><span class="chip">Fruits</span>
+<span class="chip">Vegetables</span>
+<span class="chip">Milk and dairy</span>
+<span class="chip">Eggs</span>
+<span class="chip">Bakery products</span>
+<span class="chip">Rice and grains</span>
+<span class="chip">Pulses</span>
+<span class="chip">Flour and spices</span><span class="chip chip-more">+6 more</span></div>
+    <div class="cat-cta">
+      <a href="/categories/groceries" class="btn btn-outline">
+        <span>Explore Groceries</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</article><article class="cat-card">
+  <div class="cat-media">
+    <img src="/images/cat-fast-food.png" alt="Burgers, crispy fries, pizza slice, and wraps served fresh on a warm tabletop" loading="lazy" />
+    <div class="cat-pill-overlay">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M4 11a8 8 0 0 1 16 0M5 15h14v2a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z"/></svg>
+      <span>02 · Fast Food</span>
+    </div>
+  </div>
+  <div class="cat-body">
+    <span class="badge-tag">Fast Food</span>
+    <h3>Quick Bites. Big Cravings.</h3>
+    <p>Discover quick meals and delicious snacks from nearby fast-food outlets. Explore customizable food options, combinations, and popular quick-service meals.</p>
+    <div class="chip-wrap"><span class="chip">Burgers</span>
+<span class="chip">Pizza</span>
+<span class="chip">Sandwiches</span>
+<span class="chip">Wraps</span>
+<span class="chip">Rolls</span>
+<span class="chip">Momos</span>
+<span class="chip">Fries</span>
+<span class="chip">Nuggets</span><span class="chip chip-more">+5 more</span></div>
+    <div class="cat-cta">
+      <a href="/categories/fast-food" class="btn btn-outline">
+        <span>Explore Fast Food</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</article><article class="cat-card">
+  <div class="cat-media">
+    <img src="/images/cat-stationery.png" alt="Notebooks, pens, colored pencils, watercolor brushes, geometry tools, and folders on a tidy desk" loading="lazy" />
+    <div class="cat-pill-overlay">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span>03 · Stationery</span>
+    </div>
+  </div>
+  <div class="cat-body">
+    <span class="badge-tag">Stationery</span>
+    <h3>Everything for Learning and Working.</h3>
+    <p>Find the essentials you need for school, college, creative projects, and office work from nearby stationery businesses.</p>
+    <div class="chip-wrap"><span class="chip">Pens</span>
+<span class="chip">Pencils</span>
+<span class="chip">Notebooks</span>
+<span class="chip">Registers</span>
+<span class="chip">Books</span>
+<span class="chip">Geometry boxes</span>
+<span class="chip">Art supplies</span>
+<span class="chip">Paints and brushes</span><span class="chip chip-more">+5 more</span></div>
+    <div class="cat-cta">
+      <a href="/categories/stationery" class="btn btn-outline">
+        <span>Explore Stationery</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</article><article class="cat-card">
+  <div class="cat-media">
+    <img src="/images/cat-restaurants.png" alt="Authentic Indian thali and fragrant biryani in ceramic and copper bowls on a restaurant dining table" loading="lazy" />
+    <div class="cat-pill-overlay">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E95400" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><line x1="6" y1="17" x2="18" y2="17"/></svg>
+      <span>04 · Food and Restaurants</span>
+    </div>
+  </div>
+  <div class="cat-body">
+    <span class="badge-tag">Food and Restaurants</span>
+    <h3>Discover Meals Worth Exploring.</h3>
+    <p>Explore nearby restaurants and their menus. From Indian thalis and biryani to regional cuisines, breakfast, main courses, and desserts, discover meals for every occasion.</p>
+    <div class="chip-wrap"><span class="chip">North Indian meals</span>
+<span class="chip">South Indian food</span>
+<span class="chip">Thalis</span>
+<span class="chip">Biryani</span>
+<span class="chip">Rice dishes</span>
+<span class="chip">Curries</span>
+<span class="chip">Breakfast</span>
+<span class="chip">Starters</span><span class="chip chip-more">+4 more</span></div>
+    <div class="cat-cta">
+      <a href="/categories/restaurants" class="btn btn-outline">
+        <span>Explore Restaurants</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</article><article class="cat-card">
+  <div class="cat-media">
+    <img src="/images/cat-laundry.png" alt="Neatly folded pressed cotton shirts, fresh bath towels, and a woven laundry hamper" loading="lazy" />
+    <div class="cat-pill-overlay">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+      <span>05 · Laundry Services</span>
+    </div>
+  </div>
+  <div class="cat-body">
+    <span class="badge-tag badge-tag-green">Laundry Services</span>
+    <h3>Fresh Clothes. Less Hassle.</h3>
+    <p>Find nearby laundry providers and book everyday garment-care services. Choose washing, ironing, dry cleaning, and other available services with convenient pickup and return scheduling.</p>
+    <div class="chip-wrap"><span class="chip">Regular washing</span>
+<span class="chip">Wash and iron</span>
+<span class="chip">Ironing</span>
+<span class="chip">Dry cleaning</span>
+<span class="chip">Blanket cleaning</span>
+<span class="chip">Bedding care</span>
+<span class="chip">Delicate garment care</span>
+<span class="chip">Express laundry where available</span><span class="chip chip-more">+2 more</span></div>
+    <div class="cat-cta">
+      <a href="/categories/laundry" class="btn btn-outline">
+        <span>Explore Laundry</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section id="how-it-works" class="section section-white">
+  <div class="container">
+    <div style="max-width:640px;">
+      <p class="eyebrow-plain">HOW IT WORKS</p>
+      <h2 class="section-title">Getting Started Is Simple.</h2>
+      <p class="lead">Find what you need and explore your neighbourhood marketplace in a few simple steps.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="steps-rail" aria-hidden="true"></div>
+      <div class="step-card">
+        <div class="step-head"><span class="step-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span><span class="step-num">STEP 01</span></div>
+        <h3>Download the App</h3>
+        <p>Get BazaarGo on your Android smartphone.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-head"><span class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span class="step-num">STEP 02</span></div>
+        <h3>Select Your Location</h3>
+        <p>Choose your delivery address and find businesses serving your area.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-head"><span class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><span class="step-num">STEP 03</span></div>
+        <h3>Explore and Order</h3>
+        <p>Browse categories, discover stores, select products, or book services.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-head"><span class="step-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="9 12 11 14 15 10"/></svg></span><span class="step-num">STEP 04</span></div>
+        <h3>Track Your Order</h3>
+        <p>Follow available order updates from your account.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="container">
+    <div style="max-width:640px;">
+      <p class="eyebrow-plain">APPLICATION FEATURES</p>
+      <h2 class="section-title">Everything You Need. Right in Your Pocket.</h2>
+      <p class="lead">Purpose-built mobile workflows inside the BazaarGo Android app for discovering local shops, placing orders, and booking services cleanly.</p>
+    </div>
+    <div class="features-grid">
+      <div class="card-box"><div class="icon-box"><strong>01</strong></div><h3>Smart Search</h3><p>Find products, stores, restaurants, and services through a convenient search experience.</p></div>
+      <div class="card-box"><div class="icon-box icon-box-green"><strong>02</strong></div><h3>Nearby Discovery</h3><p>Explore businesses that serve your selected location.</p></div>
+      <div class="card-box"><div class="icon-box"><strong>03</strong></div><h3>Easy Shopping</h3><p>Manage products, quantities, and selections through a simple cart.</p></div>
+      <div class="card-box"><div class="icon-box icon-box-neutral"><strong>04</strong></div><h3>Order Management</h3><p>View current orders, past purchases, and available order updates.</p></div>
+      <div class="card-box"><div class="icon-box icon-box-green"><strong>05</strong></div><h3>Saved Addresses</h3><p>Manage the delivery locations you use regularly.</p></div>
+      <div class="card-box"><div class="icon-box"><strong>06</strong></div><h3>Favorites</h3><p>Save your preferred products and stores for easy access.</p></div>
+      <div class="card-box"><div class="icon-box icon-box-neutral"><strong>07</strong></div><h3>Customer Profile</h3><p>Manage personal information, preferences, addresses, and account settings.</p></div>
+      <div class="card-box"><div class="icon-box"><strong>08</strong></div><h3>Category-Specific Booking</h3><p>Shop for products or schedule laundry services through workflows designed for each category.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <div style="max-width:640px;">
+      <p class="eyebrow-plain" style="color:var(--orange-deep);">WHY CHOOSE BAZAARGO</p>
+      <h2 class="section-title">More Convenience. Less Switching.</h2>
+      <p class="lead">BazaarGo brings multiple everyday shopping and service categories together, helping customers discover local businesses through one application.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Multiple Categories</h3><p>Explore five everyday product and service categories.</p></div></div>
+      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Local Discovery</h3><p>Find participating businesses that serve your location.</p></div></div>
+      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Easy Search</h3><p>Find products, stores, and services without unnecessary browsing.</p></div></div>
+      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Simple Ordering</h3><p>Manage selected products and service bookings in one place.</p></div></div>
+      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Order Updates</h3><p>View available order status information through your account.</p></div></div>
+      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Support</h3><p>Access help and support for your shopping and bookings.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="partner" class="section">
+  <div class="container">
+    <div class="partner-panel">
+      <div class="partner-grid">
+        <div>
+          <div class="eyebrow"><span>Merchant Partnerships</span></div>
+          <h2 class="section-title" style="margin-top:16px;">Are You a Local Business Owner?</h2>
+          <p style="margin:8px 0 0;font-size:18px;font-weight:700;color:var(--orange);">Bring Your Business Closer to Customers.</p>
+          <p class="lead">BazaarGo aims to help local grocery stores, restaurants, stationery shops, fast-food outlets, and laundry providers establish a digital presence and reach customers in their service areas.</p>
+          <div class="hero-ctas" style="margin-top:24px;">
+            <a href="/partner" class="btn btn-dark"><span>Partner With BazaarGo</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <span style="font-size:12.5px;color:var(--muted);">Submit a partnership expression of interest for review.</span>
+          </div>
+        </div>
+        <div class="merchant-types">
+          <div class="merchant-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14l-1.5 8h-11z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg><span>Grocery &amp; Kirana Stores</span></div>
+          <div class="merchant-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FF6B00" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M4 11a8 8 0 0 1 16 0M5 15h14v2a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z"/></svg><span>Fast-Food Outlets</span></div>
+          <div class="merchant-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#151515" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Stationery Shops</span></div>
+          <div class="merchant-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E95400" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><line x1="6" y1="17" x2="18" y2="17"/></svg><span>Local Restaurants</span></div>
+          <div class="merchant-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg><span>Laundry Providers</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="section">
+  <div class="container">
+    <div class="download-card">
+      <div class="download-glow-1" aria-hidden="true"></div>
+      <div class="download-grid">
+        <div>
+          <div class="download-pill">
+            <img src="/images/bazaargo-logo.png" alt="BazaarGo icon" width="24" height="24" style="width:24px;height:24px;object-fit:contain;" />
+            <span>Android Application Portal</span>
+          </div>
+
+          <h2>Your Everyday Marketplace Awaits.</h2>
+          <p class="download-sub">
+            Get BazaarGo on your Android device and explore shopping, food, and local services in one convenient place.
+          </p>
+
+          <div class="hero-ctas" style="margin-top:26px;">
+            <a id="primaryDownloadBtn" href="/downloads/BaazarGo.apk" download="BaazarGo.apk" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-btn-label>Download BazaarGo for Android</span>
+            </a>
+            <a href="/download#install-guide" class="btn btn-dark-outline">
+              Installation Instructions
+            </a>
+          </div>
+
+          <p id="downloadNotice" hidden role="status" aria-live="polite" style="margin:12px 0 0;font-size:13.5px;color:#FFF0E5;font-weight:600;"></p>
+
+          <div class="apk-meta-box">
+            <div class="apk-meta-row">
+              <span style="display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#fff;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#218B45" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 00-8.94 0L5.65 5.67c-.19-.29-.55-.38-.84-.22-.3.16-.42.54-.26.85l1.84 3.18C4.83 10.67 3.74 12.69 3.55 15h16.9c-.19-2.31-1.28-4.33-2.85-5.52z"/></svg>
+                Android 7.0+ (APK)
+              </span>
+              <span>Version: <strong style="color:#fff;">1.0</strong></span>
+              <span>Released: <strong style="color:#fff;">2026-12-11</strong></span>
+              <span>Size: <strong style="color:#fff;">30.2 MB</strong></span>
+              <span style="font-family:monospace;font-size:11px;">Pkg: com.aistudio.bazaargo.mkrzqp</span>
+            </div>
+
+            <div class="apk-sha-row">
+              <span class="sha-code">SHA-256: A9B9112615EEDF078F9ADC21C3AC9FCAEC48646916098C90DF6A54F69412FF5A</span>
+              <button id="copyShaBtn" type="button" class="copy-sha-btn">Copy Hash</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="qrPanel" class="qr-panel">
+          <div class="qr-box">
+            <div id="qrSvgHolder" class="qr-svg-holder" role="img" aria-label="QR code linking to official BazaarGo Android download"></div>
+            <span>Scan on Android</span>
+          </div>
+          <p class="qr-caption">
+            Scan with your Android camera to open the official BazaarGo download link directly on your phone.
+          </p>
+          <p id="qrLocalHint" hidden style="margin:6px 0 0;max-width:240px;font-size:11px;color:#FFF0E5;">
+            Previewing on localhost — scan once deployed on your live domain or LAN IP.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container-narrow">
+    <div style="text-align:center;">
+      <p class="eyebrow-plain">FREQUENTLY ASKED QUESTIONS</p>
+      <h2 class="section-title">Helpful Answers Before You Start</h2>
+      <p class="lead">Clear, accurate details about categories, Android installation, location discovery, laundry bookings, and support.</p>
+    </div>
+    <div class="faq-box">
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-0" type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-ans-0">
+      <span>What is BazaarGo?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-0" class="faq-answer" role="region" aria-labelledby="faq-btn-0">
+    BazaarGo is a hyperlocal multi-vendor commerce and service marketplace built to connect customers with participating neighbourhood businesses across Groceries, Fast Food, Stationery, Food and Restaurants, and Laundry Services — all inside one Android app.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-1" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-1">
+      <span>Which categories are available on BazaarGo?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-1" class="faq-answer" role="region" aria-labelledby="faq-btn-1" hidden>
+    BazaarGo supports five core categories: Groceries, Fast Food, Stationery, Food and Restaurants, and Laundry Services. Each category is organized with dedicated product attributes and order workflows.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-2" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-2">
+      <span>How can I download the app?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-2" class="faq-answer" role="region" aria-labelledby="faq-btn-2" hidden>
+    You can get the Android application directly from our Download App page. Depending on the active release configuration, the page provides either the Google Play link or the verified official APK installer along with file size, version, and SHA-256 checksum details.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-3" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-3">
+      <span>How do I place an order?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-3" class="faq-answer" role="region" aria-labelledby="faq-btn-3" hidden>
+    Open the BazaarGo Android app, select your delivery location, browse a category or nearby merchant, add items from a store to your cart (or choose a laundry pickup slot), pick delivery or counter self-pickup where offered, and confirm your Cash on Delivery order.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-4" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-4">
+      <span>How do I choose my delivery address?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-4" class="faq-answer" role="region" aria-labelledby="faq-btn-4" hidden>
+    You can pin your delivery location on the map screen and save multiple addresses (such as Home, Work, or Other) with flat/house details and landmarks inside your profile or during checkout.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-5" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-5">
+      <span>Can I find local shops near my location?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-5" class="faq-answer" role="region" aria-labelledby="faq-btn-5" hidden>
+    Yes. Once you set your delivery coordinates or address, BazaarGo discovers participating stores whose service radius covers your area and clearly displays open status, operating hours, and pickup support.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-6" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-6">
+      <span>Can I track my orders?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-6" class="faq-answer" role="region" aria-labelledby="faq-btn-6" hidden>
+    Yes. Your Orders screen in the BazaarGo Android app displays order progress (such as placed, confirmed, preparing, ready, dispatched, and delivered), delivery map updates when assigned to a rider, itemized bills, and downloadable PDF invoices.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-7" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-7">
+      <span>Does BazaarGo support laundry booking?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-7" class="faq-answer" role="region" aria-labelledby="faq-btn-7" hidden>
+    Yes. Under Laundry Services, you can select garments or per-kg services, choose a pickup date and time slot, review any merchant weight-based price adjustment in-app before accepting, and confirm garment return via doorstep QR/PIN verification.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-8" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-8">
+      <span>Is BazaarGo available on iOS?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-8" class="faq-answer" role="region" aria-labelledby="faq-btn-8" hidden>
+    Not yet. The current release is focused on Android smartphones (Android 7.0 and higher). If an iOS version is introduced in the future, it will be announced through our official website.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-9" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-9">
+      <span>How can a business join BazaarGo?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-9" class="faq-answer" role="region" aria-labelledby="faq-btn-9" hidden>
+    Local grocery stores, fast-food outlets, stationery shops, restaurants, and laundry providers can submit a partnership inquiry on our Partner With BazaarGo page or via the Contact Us form so the team can review store details and onboarding readiness.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-10" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-10">
+      <span>How do I contact customer support?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-10" class="faq-answer" role="region" aria-labelledby="faq-btn-10" hidden>
+    You can reach our support team anytime through the Contact Us page on this website, or use the Need Help option directly inside an order in the BazaarGo Android app to open a support ticket.
+  </div>
+</div>
+<div class="faq-item">
+  <h3 style="margin:0;">
+    <button id="faq-btn-11" type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-ans-11">
+      <span>How do I request account deletion?</span>
+      <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </h3>
+  <div id="faq-ans-11" class="faq-answer" role="region" aria-labelledby="faq-btn-11" hidden>
+    Visit our Account Deletion page for step-by-step instructions. You can request permanent deletion through our Contact Us form using your registered account email so your request can be verified and processed.
+  </div>
+</div>
+</div>
+    <div style="text-align:center;margin-top:26px;">
+      <a href="/faq" class="link-arrow"><span>Open dedicated FAQ page</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="/" class="brand" style="color:#fff;">
+          <img src="/images/bazaargo-logo.png" alt="BazaarGo official logo" width="40" height="40" class="brand-logo-img" />
+          <span class="brand-word" style="color:#fff;">Bazaar<span>Go</span></span>
+        </a>
+        <p style="margin:14px 0 6px;font-weight:700;color:#fff;">Everything Nearby. One App.</p>
+        <p style="margin:0;font-size:13.5px;color:rgba(255,255,255,0.65);max-width:300px;">
+          Shop. Eat. Book. More. Connecting customers with nearby grocery stores, fast-food outlets, stationery shops, restaurants, and laundry providers in one Android app.
+        </p>
+        <p data-support-email-slot hidden style="margin:12px 0 0;font-size:13.5px;color:rgba(255,255,255,0.75);">
+          Support: <a href="#" style="color:var(--orange);font-weight:700;"></a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul class="footer-links">
+          <li><a href="/about">About</a></li>
+          <li><a href="/categories">Categories</a></li>
+          <li><a href="/how-it-works">How It Works</a></li>
+          <li><a href="/features">Features</a></li>
+          <li><a href="/partner">Partner With Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Categories</h2>
+        <ul class="footer-links">
+          <li><a href="/categories/groceries">Groceries</a></li>
+          <li><a href="/categories/fast-food">Fast Food</a></li>
+          <li><a href="/categories/stationery">Stationery</a></li>
+          <li><a href="/categories/restaurants">Restaurants</a></li>
+          <li><a href="/categories/laundry">Laundry</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Support</h2>
+        <ul class="footer-links">
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/contact">Help</a></li>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms and Conditions</a></li>
+          <li><a href="/account-deletion">Account Deletion</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2>Download</h2>
+        <a href="/download" class="btn btn-primary btn-sm" style="width:100%;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Android App</span>
+        </a>
+        <p style="margin:10px 0 0;font-size:12px;color:rgba(255,255,255,0.6);">
+          Android application portal. Version 1.0 (30.2 MB).
+        </p>
+        <div id="footerSocialSlot" hidden style="margin-top:16px;">
+          <h2>Social</h2>
+          <ul class="footer-links">
+            <li><a id="footerInstagram" hidden target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a id="footerYouTube" hidden target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-current-year>2026</span> BazaarGo. All rights reserved.</span>
+      <span>Everything Nearby. One App. · Shop. Eat. Book. More.</span>
+    </div>
+  </div>
+</footer>
+  <script src="/js/site-config.js"></script>
+  <script src="/js/qrcode.min.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
