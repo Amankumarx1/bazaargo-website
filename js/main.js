@@ -27,6 +27,42 @@
     });
   }
 
+  // 1b. Header Scroll Elevation & Progressive Scroll-Reveal
+  const headerEl = document.querySelector(".site-header");
+  if (headerEl) {
+    const syncHeaderShadow = function () {
+      headerEl.classList.toggle("is-scrolled", window.scrollY > 12);
+    };
+    syncHeaderShadow();
+    window.addEventListener("scroll", syncHeaderShadow, { passive: true });
+  }
+
+  const prefersReduced =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const revealNodes = document.querySelectorAll("[data-reveal]");
+  if (!prefersReduced && revealNodes.length > 0 && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("reveal-enabled");
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-revealed");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+    );
+    revealNodes.forEach(function (el) {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92) {
+        el.classList.add("is-revealed");
+      } else {
+        observer.observe(el);
+      }
+    });
+  }
+
   // 2. Scroll-spy on Homepage Navigation
   const isHome =
     window.location.pathname === "/" ||
@@ -54,23 +90,37 @@
     window.addEventListener("scroll", updateActiveNav, { passive: true });
   }
 
-  // 3. Illustrative Smartphone Preview Tabs
-  const phoneTabs = document.querySelectorAll("[data-phone-tab]");
+  // 3. Illustrative Smartphone Preview Tabs (+ Arrow key support)
+  const phoneTabs = Array.from(document.querySelectorAll("[data-phone-tab]"));
   const phonePanels = document.querySelectorAll("[data-phone-panel]");
   if (phoneTabs.length > 0 && phonePanels.length > 0) {
-    phoneTabs.forEach(function (btn) {
+    function activatePhoneTab(btn) {
+      const target = btn.getAttribute("data-phone-tab");
+      phoneTabs.forEach(function (t) {
+        t.setAttribute("aria-selected", t === btn ? "true" : "false");
+      });
+      phonePanels.forEach(function (panel) {
+        if (panel.getAttribute("data-phone-panel") === target) {
+          panel.removeAttribute("hidden");
+        } else {
+          panel.setAttribute("hidden", "");
+        }
+      });
+    }
+
+    phoneTabs.forEach(function (btn, idx) {
       btn.addEventListener("click", function () {
-        const target = btn.getAttribute("data-phone-tab");
-        phoneTabs.forEach(function (t) {
-          t.setAttribute("aria-selected", t === btn ? "true" : "false");
-        });
-        phonePanels.forEach(function (panel) {
-          if (panel.getAttribute("data-phone-panel") === target) {
-            panel.removeAttribute("hidden");
-          } else {
-            panel.setAttribute("hidden", "");
-          }
-        });
+        activatePhoneTab(btn);
+      });
+      btn.addEventListener("keydown", function (ev) {
+        if (ev.key === "ArrowRight" || ev.key === "ArrowLeft") {
+          const nextIdx =
+            ev.key === "ArrowRight"
+              ? (idx + 1) % phoneTabs.length
+              : (idx - 1 + phoneTabs.length) % phoneTabs.length;
+          phoneTabs[nextIdx].focus();
+          activatePhoneTab(phoneTabs[nextIdx]);
+        }
       });
     });
   }

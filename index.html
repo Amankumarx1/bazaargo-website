@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="/images/bazaargo-logo.png" />
   <link rel="icon" type="image/png" href="/images/favicon.png" />
   <link rel="apple-touch-icon" href="/images/bazaargo-logo.png" />
-  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/styles.css?v=2" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"BazaarGo","operatingSystem":"Android","applicationCategory":"ShoppingApplication","description":"BazaarGo brings groceries, fast food, stationery, food and restaurants, and laundry services from participating local businesses into one Android application.","url":"https://bazaargo-app.vercel.app"}</script>
 </head>
 <body>
@@ -74,7 +74,7 @@
 <section id="top" class="hero">
   <div class="container grid-2">
     <div>
-      <div class="eyebrow"><span>YOUR LOCAL MARKETPLACE</span></div>
+      <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>YOUR LOCAL MARKETPLACE</span></div>
       <h1 class="hero-title">Everything Nearby.<br /><span class="accent">One App.</span></h1>
       <p class="lead">
         From fresh groceries and delicious meals to stationery and laundry services, discover your everyday essentials and local services through one convenient application.
@@ -86,12 +86,31 @@
       <p class="hero-note">
         Your everyday local marketplace, right at your fingertips. <span class="tag-green">· Android v1.0</span>
       </p>
+      <div class="hero-cat-pills" aria-label="Quick category links">
+        <a href="/categories/groceries" class="hero-cat-pill"><span class="eyebrow-dot" style="background:var(--green);box-shadow:none;"></span>Groceries</a>
+        <a href="/categories/fast-food" class="hero-cat-pill">Fast Food</a>
+        <a href="/categories/stationery" class="hero-cat-pill">Stationery</a>
+        <a href="/categories/restaurants" class="hero-cat-pill">Restaurants</a>
+        <a href="/categories/laundry" class="hero-cat-pill">Laundry</a>
+      </div>
     </div>
 
     <div class="phone-wrap">
       <div class="phone-glow" aria-hidden="true"></div>
+      <div class="phone-float-pill phone-float-1" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#218B45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14l-1.5 8h-11z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+        <span>5 Local Categories</span>
+      </div>
+      <div class="phone-float-pill phone-float-2" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FF6B00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>COD &amp; QR Handoff</span>
+      </div>
       <div class="phone-device">
-        <div class="phone-speaker"><span></span></div>
+        <div class="phone-status-bar">
+          <span>9:41</span>
+          <div class="phone-speaker"><span></span></div>
+          <span>5G</span>
+        </div>
         <div class="phone-top">
           <div class="phone-top-left">
             <img src="/images/bazaargo-logo.png" alt="BazaarGo icon" width="28" height="28" style="width:28px;height:28px;object-fit:contain;" />
@@ -175,12 +194,13 @@
         </div>
 
         <div class="phone-footer-note">Illustrative Android interface preview · Features shown match live app workflows</div>
+        <div class="phone-home-bar" aria-hidden="true"></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="about" class="section section-white">
+<section id="about" class="section section-white" data-reveal>
   <div class="container grid-2">
     <div class="photo-frame">
       <img src="/images/intro-marketplace.png" alt="Warm local Indian marketplace counter with saffron shopping bag filled with fresh groceries" loading="lazy" />
@@ -199,7 +219,7 @@
   </div>
 </section>
 
-<section id="categories" class="section">
+<section id="categories" class="section" data-reveal>
   <div class="container">
     <div class="section-head-row">
       <div style="max-width:640px;">
@@ -350,7 +370,7 @@
   </div>
 </section>
 
-<section id="how-it-works" class="section section-white">
+<section id="how-it-works" class="section section-white" data-reveal>
   <div class="container">
     <div style="max-width:640px;">
       <p class="eyebrow-plain">HOW IT WORKS</p>
@@ -383,7 +403,7 @@
   </div>
 </section>
 
-<section id="features" class="section">
+<section id="features" class="section" data-reveal>
   <div class="container">
     <div style="max-width:640px;">
       <p class="eyebrow-plain">APPLICATION FEATURES</p>
@@ -391,19 +411,43 @@
       <p class="lead">Purpose-built mobile workflows inside the BazaarGo Android app for discovering local shops, placing orders, and booking services cleanly.</p>
     </div>
     <div class="features-grid">
-      <div class="card-box"><div class="icon-box"><strong>01</strong></div><h3>Smart Search</h3><p>Find products, stores, restaurants, and services through a convenient search experience.</p></div>
-      <div class="card-box"><div class="icon-box icon-box-green"><strong>02</strong></div><h3>Nearby Discovery</h3><p>Explore businesses that serve your selected location.</p></div>
-      <div class="card-box"><div class="icon-box"><strong>03</strong></div><h3>Easy Shopping</h3><p>Manage products, quantities, and selections through a simple cart.</p></div>
-      <div class="card-box"><div class="icon-box icon-box-neutral"><strong>04</strong></div><h3>Order Management</h3><p>View current orders, past purchases, and available order updates.</p></div>
-      <div class="card-box"><div class="icon-box icon-box-green"><strong>05</strong></div><h3>Saved Addresses</h3><p>Manage the delivery locations you use regularly.</p></div>
-      <div class="card-box"><div class="icon-box"><strong>06</strong></div><h3>Favorites</h3><p>Save your preferred products and stores for easy access.</p></div>
-      <div class="card-box"><div class="icon-box icon-box-neutral"><strong>07</strong></div><h3>Customer Profile</h3><p>Manage personal information, preferences, addresses, and account settings.</p></div>
-      <div class="card-box"><div class="icon-box"><strong>08</strong></div><h3>Category-Specific Booking</h3><p>Shop for products or schedule laundry services through workflows designed for each category.</p></div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><span class="feature-index">01</span></div>
+        <h3>Smart Search</h3><p>Find products, stores, restaurants, and services through a convenient search experience.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box icon-box-green"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><span class="feature-index">02</span></div>
+        <h3>Nearby Discovery</h3><p>Explore businesses that serve your selected location.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><span class="feature-index">03</span></div>
+        <h3>Easy Shopping</h3><p>Manage products, quantities, and selections through a simple cart.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box icon-box-neutral"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="9 12 11 14 15 10"/></svg></div><span class="feature-index">04</span></div>
+        <h3>Order Management</h3><p>View current orders, past purchases, and available order updates.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box icon-box-green"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><span class="feature-index">05</span></div>
+        <h3>Saved Addresses</h3><p>Manage the delivery locations you use regularly.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><span class="feature-index">06</span></div>
+        <h3>Favorites</h3><p>Save your preferred products and stores for easy access.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box icon-box-neutral"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><span class="feature-index">07</span></div>
+        <h3>Customer Profile</h3><p>Manage personal information, preferences, addresses, and account settings.</p>
+      </div>
+      <div class="card-box">
+        <div class="card-box-head"><div class="icon-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div><span class="feature-index">08</span></div>
+        <h3>Category-Specific Booking</h3><p>Shop for products or schedule laundry services through workflows designed for each category.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section section-tint">
+<section class="section section-tint" data-reveal>
   <div class="container">
     <div style="max-width:640px;">
       <p class="eyebrow-plain" style="color:var(--orange-deep);">WHY CHOOSE BAZAARGO</p>
@@ -411,17 +455,17 @@
       <p class="lead">BazaarGo brings multiple everyday shopping and service categories together, helping customers discover local businesses through one application.</p>
     </div>
     <div class="benefits-grid">
-      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Multiple Categories</h3><p>Explore five everyday product and service categories.</p></div></div>
-      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Local Discovery</h3><p>Find participating businesses that serve your location.</p></div></div>
-      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Easy Search</h3><p>Find products, stores, and services without unnecessary browsing.</p></div></div>
-      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Simple Ordering</h3><p>Manage selected products and service bookings in one place.</p></div></div>
-      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Order Updates</h3><p>View available order status information through your account.</p></div></div>
-      <div class="benefit-card"><div class="icon-box">✓</div><div><h3>Support</h3><p>Access help and support for your shopping and bookings.</p></div></div>
+      <div class="benefit-card"><div class="icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Multiple Categories</h3><p>Explore five everyday product and service categories.</p></div></div>
+      <div class="benefit-card"><div class="icon-box icon-box-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Local Discovery</h3><p>Find participating businesses that serve your location.</p></div></div>
+      <div class="benefit-card"><div class="icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Easy Search</h3><p>Find products, stores, and services without unnecessary browsing.</p></div></div>
+      <div class="benefit-card"><div class="icon-box icon-box-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Simple Ordering</h3><p>Manage selected products and service bookings in one place.</p></div></div>
+      <div class="benefit-card"><div class="icon-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Order Updates</h3><p>View available order status information through your account.</p></div></div>
+      <div class="benefit-card"><div class="icon-box icon-box-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><div><h3>Support</h3><p>Access help and support for your shopping and bookings.</p></div></div>
     </div>
   </div>
 </section>
 
-<section id="partner" class="section">
+<section id="partner" class="section" data-reveal>
   <div class="container">
     <div class="partner-panel">
       <div class="partner-grid">
@@ -447,7 +491,7 @@
   </div>
 </section>
 
-<section id="download" class="section">
+<section id="download" class="section" data-reveal>
   <div class="container">
     <div class="download-card">
       <div class="download-glow-1" aria-hidden="true"></div>
@@ -511,7 +555,7 @@
   </div>
 </section>
 
-<section id="faq" class="section">
+<section id="faq" class="section" data-reveal>
   <div class="container-narrow">
     <div style="text-align:center;">
       <p class="eyebrow-plain">FREQUENTLY ASKED QUESTIONS</p>
@@ -737,6 +781,6 @@
 </footer>
   <script src="/js/site-config.js"></script>
   <script src="/js/qrcode.min.js"></script>
-  <script src="/js/main.js"></script>
+  <script src="/js/main.js?v=2"></script>
 </body>
 </html>
