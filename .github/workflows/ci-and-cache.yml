@@ -1,0 +1,41 @@
+name: Website CI & Edge Cache Warm
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Keep Vercel Edge Catalog Cache warm every 15 minutes during active hours
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax-check catalog edge API and frontend scripts
+        run: |
+          node --check api/catalog.js
+          node --check js/site-config.js
+          node --check js/main.js
+      - name: Verify required static pages and APK asset exist
+        run: |
+          test -f index.html
+          test -f download.html
+          test -f downloads/BaazarGo.apk
+          test -f vercel.json
+
+  warm-edge-cache:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Warm BazaarGo Website & Vercel Catalog Cache
+        run: |
+          curl -fsS -o /dev/null -w "Home HTTP %{http_code}\n" "https://bazaargo-app.vercel.app/"
+          curl -fsS -D - -o /dev/null "https://bazaargo-app.vercel.app/api/catalog?resource=bundle" | grep -iE "^(http/|x-vercel-cache|cache-control|cdn-cache-control)" || true
