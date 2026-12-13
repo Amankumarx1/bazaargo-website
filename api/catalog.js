@@ -98,12 +98,19 @@ function fetchItems(baseUrl, anonKey, category, shopId, offset, limit) {
   );
 }
 
-function fetchCoupons(baseUrl, anonKey) {
-  return fetchSupabaseRest(
-    baseUrl,
-    anonKey,
-    `coupons?select=${COUPON_SELECT}&is_active=eq.true&limit=30`
-  );
+async function fetchCoupons(baseUrl, anonKey) {
+  try {
+    return await fetchSupabaseRest(
+      baseUrl,
+      anonKey,
+      `coupons?select=${COUPON_SELECT}&is_active=eq.true&limit=30`
+    );
+  } catch (err) {
+    if (err && (err.status === 401 || err.status === 403)) {
+      return [];
+    }
+    throw err;
+  }
 }
 
 export async function OPTIONS() {
