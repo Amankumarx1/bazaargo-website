@@ -18,7 +18,7 @@ window.BAZAARGO_CONFIG = {
   // Contact & Form Configuration
   // Optional external form endpoint (e.g., Formspree / Web3Forms HTTPS URL)
   contactFormEndpoint: "",
-  supportEmail: "",
+  supportEmail: "bazaargo.team@gmail.com",
   merchantContactUrl: "/partner",
 
   // Official Social Links (hidden in footer if left blank)
