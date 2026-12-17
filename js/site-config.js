@@ -10,9 +10,9 @@ window.BAZAARGO_CONFIG = {
   playStoreUrl: "",
   apkDownloadUrl: "/downloads/BaazarGo.apk",
   appVersion: "1.0",
-  releaseDate: "2026-12-11",
-  apkSize: "30.2 MB",
-  apkSha256: "A9B9112615EEDF078F9ADC21C3AC9FCAEC48646916098C90DF6A54F69412FF5A",
+  releaseDate: "2026-12-17",
+  apkSize: "8.6 MB",
+  apkSha256: "99F186961EE8599D16117E0F05A9C2F333FAAFD2E81F71345062B8D6209E97FB",
   androidPackageId: "com.aistudio.bazaargo.mkrzqp",
 
   // Contact & Form Configuration
